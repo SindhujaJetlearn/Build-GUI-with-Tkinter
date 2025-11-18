@@ -1,0 +1,11 @@
+Computer - Rock & Player Paper : Player wins
+Computer - Rock & Player Rock : draw
+Computer - Rock & Player Scissors : Computer wins
+
+Computer - Paper & Player Paper : draw
+Computer - Paper & Player Rock : Computer wins
+Computer - Paper & Player Scissors : Player wins
+
+Computer - Scissors &   Player Paper : Computer wins 
+Computer - Scissors & Player Rock : Player wins
+Computer - Scissors & Player Scissors : draw
